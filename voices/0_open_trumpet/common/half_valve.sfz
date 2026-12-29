@@ -1,0 +1,82 @@
+// Sfz exported from a sf2 file with Polyphone
+// Author     : Dan Hosier
+// Trumpet    : John Packer JP351SW (large bore,  reverse lead pipe)
+// Mouthpiece : DEGAW7 (7C nylon cup that's been shaved at the corners)
+// Copyright  : GNU GPLv3
+// Date       : 2026/12/29
+
+<group>
+sw_last=28
+sw_label=half_valve
+amp_veltrack=100
+ampeg_attack=0.000999942
+cutoff=4978
+fil_type=lpf_2p
+fil_veltrack=2400
+loop_mode=loop_continuous
+
+<region> sample=..\samples\0_open_trumpet\common\half_valve\Gb3_m.wav
+lokey=52 hikey=55
+loop_end=345336
+loop_start=213049
+pitch_keycenter=54
+
+<region> sample=..\samples\0_open_trumpet\common\half_valve\A3_m.wav
+lokey=56 hikey=58
+loop_end=255694
+loop_start=162750
+pitch_keycenter=57
+
+<region> sample=..\samples\0_open_trumpet\common\half_valve\C4_m.wav
+lokey=59 hikey=61
+loop_end=389630
+loop_start=79310
+pitch_keycenter=60
+
+<region> sample=..\samples\0_open_trumpet\common\half_valve\Eb4_m.wav
+lokey=62 hikey=64
+loop_end=348120
+loop_start=267955
+pitch_keycenter=63
+
+<region> sample=..\samples\0_open_trumpet\common\half_valve\Gb4_m.wav
+lokey=65 hikey=67
+loop_end=326377
+loop_start=222680
+pitch_keycenter=66
+
+<region> sample=..\samples\0_open_trumpet\common\half_valve\A4_m.wav
+lokey=68 hikey=70
+loop_end=267997
+loop_start=151787
+pitch_keycenter=69
+
+<region> sample=..\samples\0_open_trumpet\common\half_valve\C5_m.wav
+lokey=71 hikey=73
+loop_end=281329
+loop_start=139880
+pitch_keycenter=72
+
+<region> sample=..\samples\0_open_trumpet\common\half_valve\Eb5_m.wav
+lokey=74 hikey=76
+loop_end=210299
+loop_start=134040
+pitch_keycenter=75
+
+<region> sample=..\samples\0_open_trumpet\common\half_valve\Gb5_m.wav
+lokey=77 hikey=79
+loop_end=297936
+loop_start=102488
+pitch_keycenter=78
+
+<region> sample=..\samples\0_open_trumpet\common\half_valve\A5_m.wav
+lokey=80 hikey=82
+loop_end=261759
+loop_start=159497
+pitch_keycenter=81
+
+<region> sample=..\samples\0_open_trumpet\common\half_valve\C6_m.wav
+lokey=83 hikey=99
+loop_end=228619
+loop_start=112935
+pitch_keycenter=84

@@ -1,0 +1,220 @@
+// Sfz exported from a sf2 file with Polyphone
+// Name      : BigBandTrumpets
+// Author    : Dan Hosier
+// Copyright : GNU GPL
+// Date      : 2026/11/26
+// Comment   : 
+
+<group>
+sw_last=49 // Db3
+sw_label=flugel_base
+amp_veltrack=100
+ampeg_attack=0.000999942
+cutoff=4978
+fil_type=lpf_2p
+fil_veltrack=2400
+loop_mode=loop_continuous
+
+<region> sample=..\samples\1_doublers\flugel\base\Gb3_p.wav
+lokey=52 hikey=55
+lovel=1 hivel=59
+loop_end=318844
+loop_start=112122
+pitch_keycenter=54
+
+<region> sample=..\samples\1_doublers\flugel\base\Gb3_m.wav
+lokey=52 hikey=55
+lovel=60 hivel=100
+loop_end=138450
+loop_start=63884
+pitch_keycenter=54
+
+<region> sample=..\samples\1_doublers\flugel\base\Gb3_f.wav
+lokey=52 hikey=55
+lovel=101 hivel=127
+loop_end=207902
+loop_start=111949
+pitch_keycenter=54
+
+<region> sample=..\samples\1_doublers\flugel\base\A3_p.wav
+lokey=56 hikey=58
+lovel=1 hivel=59
+loop_end=175860
+loop_start=63750
+pitch_keycenter=57
+
+<region> sample=..\samples\1_doublers\flugel\base\A3_m.wav
+lokey=56 hikey=58
+lovel=60 hivel=100
+loop_end=172719
+loop_start=95319
+pitch_keycenter=57
+
+<region> sample=..\samples\1_doublers\flugel\base\A3_f.wav
+lokey=56 hikey=58
+lovel=101 hivel=127
+loop_end=255078
+loop_start=145652
+pitch_keycenter=57
+
+<region> sample=..\samples\1_doublers\flugel\base\C4_p.wav
+lokey=59 hikey=61
+lovel=1 hivel=80
+loop_end=244153
+loop_start=130341
+pitch_keycenter=60
+
+<region> sample=..\samples\1_doublers\flugel\base\C4_m.wav
+lokey=59 hikey=61
+lovel=81 hivel=127
+loop_end=278337
+loop_start=182815
+pitch_keycenter=60
+
+<region> sample=..\samples\1_doublers\flugel\base\Eb4_p.wav
+lokey=62 hikey=64
+lovel=1 hivel=59
+loop_end=267330
+loop_start=77900
+pitch_keycenter=63
+
+<region> sample=..\samples\1_doublers\flugel\base\Eb4_m.wav
+lokey=62 hikey=64
+lovel=60 hivel=100
+loop_end=249950
+loop_start=146179
+pitch_keycenter=63
+
+<region> sample=..\samples\1_doublers\flugel\base\Eb4_f.wav
+lokey=62 hikey=64
+lovel=101 hivel=127
+loop_end=282966
+loop_start=158678
+pitch_keycenter=63
+
+<region> sample=..\samples\1_doublers\flugel\base\Gb4_p.wav
+lokey=65 hikey=67
+lovel=1 hivel=59
+loop_end=270385
+loop_start=135100
+pitch_keycenter=66
+
+<region> sample=..\samples\1_doublers\flugel\base\Gb4_m.wav
+lokey=65 hikey=67
+lovel=60 hivel=100
+loop_end=230359
+loop_start=146874
+pitch_keycenter=66
+
+<region> sample=..\samples\1_doublers\flugel\base\Gb4_f.wav
+lokey=65 hikey=67
+lovel=101 hivel=127
+loop_end=148550
+loop_start=56667
+pitch_keycenter=66
+
+<region> sample=..\samples\1_doublers\flugel\base\A4_p.wav
+lokey=68 hikey=70
+lovel=1 hivel=59
+loop_end=306249
+loop_start=229573
+pitch_keycenter=69
+
+<region> sample=..\samples\1_doublers\flugel\base\A4_m.wav
+lokey=68 hikey=70
+lovel=60 hivel=100
+loop_end=322431
+loop_start=170498
+pitch_keycenter=69
+
+<region> sample=..\samples\1_doublers\flugel\base\A4_f.wav
+lokey=68 hikey=70
+lovel=101 hivel=127
+loop_end=244833
+loop_start=89594
+pitch_keycenter=69
+
+<region> sample=..\samples\1_doublers\flugel\base\C5_p.wav
+lokey=71 hikey=73
+lovel=1 hivel=59
+loop_end=250362
+loop_start=145274
+pitch_keycenter=72
+
+<region> sample=..\samples\1_doublers\flugel\base\C5_m.wav
+lokey=71 hikey=73
+lovel=60 hivel=100
+loop_end=267018
+loop_start=158113
+pitch_keycenter=72
+
+<region> sample=..\samples\1_doublers\flugel\base\C5_f.wav
+lokey=71 hikey=73
+lovel=101 hivel=127
+loop_end=197701
+loop_start=111603
+pitch_keycenter=72
+
+<region> sample=..\samples\1_doublers\flugel\base\Eb5_p.wav
+lokey=74 hikey=76
+lovel=1 hivel=59
+loop_end=300573
+loop_start=174085
+pitch_keycenter=75
+
+<region> sample=..\samples\1_doublers\flugel\base\Eb5_m.wav
+lokey=74 hikey=76
+lovel=60 hivel=100
+loop_end=290151
+loop_start=156061
+pitch_keycenter=75
+
+<region> sample=..\samples\1_doublers\flugel\base\Eb5_f.wav
+lokey=74 hikey=76
+lovel=101 hivel=127
+loop_end=267561
+loop_start=120485
+pitch_keycenter=75
+
+<region> sample=..\samples\1_doublers\flugel\base\Gb5_p.wav
+lokey=77 hikey=79
+lovel=1 hivel=59
+loop_end=278527
+loop_start=150915
+pitch_keycenter=78
+
+<region> sample=..\samples\1_doublers\flugel\base\Gb5_m.wav
+lokey=77 hikey=79
+lovel=60 hivel=100
+loop_end=258105
+loop_start=127719
+pitch_keycenter=78
+
+<region> sample=..\samples\1_doublers\flugel\base\Gb5_f.wav
+lokey=77 hikey=79
+lovel=101 hivel=127
+loop_end=220197
+loop_start=105973
+pitch_keycenter=78
+
+<region> sample=..\samples\1_doublers\flugel\base\A5_p.wav
+lokey=80 hikey=95
+lovel=1 hivel=59
+loop_end=329007
+loop_start=160093
+pitch_keycenter=81
+
+<region> sample=..\samples\1_doublers\flugel\base\A5_m.wav
+lokey=80 hikey=95
+lovel=60 hivel=100
+loop_end=312275
+loop_start=92006
+pitch_keycenter=81
+
+<region> sample=..\samples\1_doublers\flugel\base\A5_f.wav
+lokey=80 hikey=95
+lovel=101 hivel=127
+loop_end=310478
+loop_start=134877
+pitch_keycenter=81
+

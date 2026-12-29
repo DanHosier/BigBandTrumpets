@@ -1,0 +1,10 @@
+<global>
+sw_lokey=20
+sw_hikey=51
+sw_default=48
+
+#include "0_open_trumpet/lead_1/base.sfz"
+#include "1_doublers/base_doublers.sfz"
+#include "2_mutes/base_mutes.sfz"
+
+#include "0_open_trumpet/effects.sfz"

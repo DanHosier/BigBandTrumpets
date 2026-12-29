@@ -1,0 +1,76 @@
+// Sfz exported from a sf2 file with Polyphone
+// Author     : Dan Hosier
+// Trumpet    : John Packer JP351SW (large bore,  reverse lead pipe)
+// Mouthpiece : DEGAW7 (7C nylon cup that's been shaved at the corners)
+// Copyright  : GNU GPLv3
+// Date       : 2026/12/29
+
+<group>
+sw_last=21
+sw_label=fp_cresc
+amp_veltrack=100
+ampeg_attack=0.000999942
+cutoff=4978
+fil_type=lpf_2p
+fil_veltrack=2400
+loop_mode=loop_continuous
+
+<region> sample=..\\samples\0_open_trumpet\common\fp_cresc\A3_f.wav
+lokey=52 hikey=58
+loop_end=204616
+loop_start=45820
+pitch_keycenter=57
+
+<region> sample=..\\samples\0_open_trumpet\common\fp_cresc\C4_f.wav
+lokey=59 hikey=61
+loop_end=200779
+loop_start=44478
+pitch_keycenter=60
+
+<region> sample=..\\samples\0_open_trumpet\common\fp_cresc\Eb4_f.wav
+lokey=62 hikey=64
+loop_end=210489
+loop_start=76617
+pitch_keycenter=63
+
+<region> sample=..\\samples\0_open_trumpet\common\fp_cresc\Gb4_f.wav
+lokey=65 hikey=67
+loop_end=215653
+loop_start=47656
+pitch_keycenter=66
+
+<region> sample=..\\samples\0_open_trumpet\common\fp_cresc\A4_f.wav
+lokey=68 hikey=70
+loop_end=222438
+loop_start=44625
+pitch_keycenter=69
+
+<region> sample=..\\samples\0_open_trumpet\common\fp_cresc\C5_f.wav
+lokey=71 hikey=73
+loop_end=218134
+loop_start=53233
+pitch_keycenter=72
+
+<region> sample=..\\samples\0_open_trumpet\common\fp_cresc\Eb5_f.wav
+lokey=74 hikey=76
+loop_end=182800
+loop_start=133798
+pitch_keycenter=75
+
+<region> sample=..\\samples\0_open_trumpet\common\fp_cresc\Gb5_f.wav
+lokey=77 hikey=79
+loop_end=210051
+loop_start=103538
+pitch_keycenter=78
+
+<region> sample=..\\samples\0_open_trumpet\common\fp_cresc\A5_f.wav
+lokey=80 hikey=82
+loop_end=191508
+loop_start=44337
+pitch_keycenter=81
+
+<region> sample=..\\samples\0_open_trumpet\common\fp_cresc\C6_f.wav
+lokey=83 hikey=99
+loop_end=215562
+loop_start=45655
+pitch_keycenter=84

@@ -1,0 +1,9 @@
+// This includes all the base mute voices. 
+
+#include "2_mutes/bucket/base.sfz"
+#include "2_mutes/cup/base.sfz"
+#include "2_mutes/harmon/base.sfz"
+#include "2_mutes/harmon_stem/base.sfz"
+#include "2_mutes/plunger_closed/base.sfz"
+#include "2_mutes/plunger_wah/base.sfz"
+#include "2_mutes/straight/base.sfz" 

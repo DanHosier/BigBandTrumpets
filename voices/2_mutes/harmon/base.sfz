@@ -1,0 +1,82 @@
+// Sfz exported from a sf2 file with Polyphone
+// Name      : BigBandTrumpets
+// Author    : Dan Hosier
+// Copyright : GNU GPL
+// Date      : 2026/11/26
+// Comment   : 
+
+<group>
+sw_last=44 // Ab2
+sw_label=2_mutes\harmon\base\no_mic_base
+amp_veltrack=100
+ampeg_attack=0.000999942
+cutoff=4978
+fil_type=lpf_2p
+fil_veltrack=2400
+loop_mode=loop_continuous
+
+<region> sample=..\samples\2_mutes\harmon\base\Gb3_f.wav
+lokey=52 hikey=55
+loop_end=178793
+loop_start=51684
+pitch_keycenter=54
+
+<region> sample=..\samples\2_mutes\harmon\base\A3_f.wav
+lokey=56 hikey=58
+loop_end=194672
+loop_start=53638
+pitch_keycenter=57
+
+<region> sample=..\samples\2_mutes\harmon\base\C4_f.wav
+lokey=59 hikey=61
+loop_end=145366
+loop_start=75292
+pitch_keycenter=60
+
+<region> sample=..\samples\2_mutes\harmon\base\Eb4_f.wav
+lokey=62 hikey=64
+loop_end=196726
+loop_start=120318
+pitch_keycenter=63
+
+<region> sample=..\samples\2_mutes\harmon\base\Gb4_f.wav
+lokey=65 hikey=67
+loop_end=167192
+loop_start=52999
+pitch_keycenter=66
+
+<region> sample=..\samples\2_mutes\harmon\base\A4_f.wav
+lokey=68 hikey=70
+loop_end=195628
+loop_start=93623
+pitch_keycenter=69
+
+<region> sample=..\samples\2_mutes\harmon\base\C5_f.wav
+lokey=71 hikey=73
+loop_end=202103
+loop_start=113549
+pitch_keycenter=72
+
+<region> sample=..\samples\2_mutes\harmon\base\Eb5_f.wav
+lokey=74 hikey=76
+loop_end=178827
+loop_start=73316
+pitch_keycenter=75
+
+<region> sample=..\samples\2_mutes\harmon\base\Gb5_f.wav
+lokey=77 hikey=79
+loop_end=196893
+loop_start=104934
+pitch_keycenter=78
+
+<region> sample=..\samples\2_mutes\harmon\base\A5_f.wav
+lokey=80 hikey=82
+loop_end=258229
+loop_start=152751
+pitch_keycenter=81
+
+<region> sample=..\samples\2_mutes\harmon\base\C6_f.wav
+lokey=83 hikey=127
+loop_end=185381
+loop_start=134642
+pitch_keycenter=84

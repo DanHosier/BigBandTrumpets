@@ -1,0 +1,60 @@
+// Sfz exported from a sf2 file with Polyphone
+// Author     : Dan Hosier
+// Trumpet    : John Packer JP351SW (large bore,  reverse lead pipe)
+// Mouthpiece : DEGAW7 (7C nylon cup that's been shaved at the corners)
+// Copyright  : GNU GPLv3
+// Date       : 2026/12/29
+
+<group>
+sw_last=31
+sw_label=long_fall
+amp_veltrack=100
+ampeg_attack=0.000999942
+cutoff=4978
+fil_type=lpf_2p
+fil_veltrack=2400
+loop_mode=no_loop
+
+<region> sample=..\samples\0_open_trumpet\common\long_fall\Gb3_f.wav
+lokey=52 hikey=55
+pitch_keycenter=54
+
+<region> sample=..\samples\0_open_trumpet\common\long_fall\A3_f.wav
+lokey=56 hikey=58
+pitch_keycenter=57
+
+<region> sample=..\samples\0_open_trumpet\common\long_fall\C4_f.wav
+lokey=59 hikey=61
+pitch_keycenter=60
+
+<region> sample=..\samples\0_open_trumpet\common\long_fall\Eb4_f.wav
+lokey=62 hikey=64
+pitch_keycenter=63
+
+<region> sample=..\samples\0_open_trumpet\common\long_fall\Gb4_f.wav
+lokey=65 hikey=67
+pitch_keycenter=66
+
+<region> sample=..\samples\0_open_trumpet\common\long_fall\A4_f.wav
+lokey=68 hikey=70
+pitch_keycenter=69
+
+<region> sample=..\samples\0_open_trumpet\common\long_fall\C5_f.wav
+lokey=71 hikey=73
+pitch_keycenter=72
+
+<region> sample=..\samples\0_open_trumpet\common\long_fall\Eb5_f.wav
+lokey=74 hikey=76
+pitch_keycenter=75
+
+<region> sample=..\samples\0_open_trumpet\common\long_fall\Gb5_f.wav
+lokey=77 hikey=79
+pitch_keycenter=78
+
+<region> sample=..\samples\0_open_trumpet\common\long_fall\A5_f.wav
+lokey=80 hikey=82
+pitch_keycenter=81
+
+<region> sample=..\samples\0_open_trumpet\common\long_fall\C6_f.wav
+lokey=83 hikey=99
+pitch_keycenter=84

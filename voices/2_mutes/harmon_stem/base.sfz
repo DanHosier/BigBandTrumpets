@@ -1,0 +1,192 @@
+// Sfz exported from a sf2 file with Polyphone
+// Name      : BigBandTrumpets
+// Author    : Dan Hosier
+// Copyright : GNU GPL
+// Date      : 2026/11/26
+// Comment   : 
+
+<group>
+sw_last=37 \\ Db2
+sw_label=Harmon_Stem_Base
+amp_veltrack=100
+ampeg_attack=0.000999942
+cutoff=4978
+fil_type=lpf_2p
+fil_veltrack=2400
+loop_mode=loop_continuous
+
+<region> sample=..\samples\2_mutes\harmon_stem\base\Gb3_p.wav
+lokey=52 hikey=55
+lovel=1 hivel=69
+loop_end=150209
+loop_start=45728
+pitch_keycenter=54
+
+<region> sample=..\samples\2_mutes\harmon_stem\base\Gb3_f.wav
+lokey=52 hikey=55
+lovel=70 hivel=127
+loop_end=157303
+loop_start=71079
+pitch_keycenter=54
+
+<region> sample=..\samples\2_mutes\harmon_stem\base\A3_p.wav
+lokey=56 hikey=58
+lovel=1 hivel=69
+loop_end=155148
+loop_start=80892
+pitch_keycenter=57
+
+<region> sample=..\samples\2_mutes\harmon_stem\base\A3_f.wav
+lokey=56 hikey=58
+lovel=70 hivel=127
+loop_end=183379
+loop_start=95306
+pitch_keycenter=57
+
+<region> sample=..\samples\2_mutes\harmon_stem\base\C4_p.wav
+lokey=59 hikey=61
+lovel=1 hivel=69
+loop_end=276193
+loop_start=211457
+pitch_keycenter=60
+
+<region> sample=..\samples\2_mutes\harmon_stem\base\C4_f.wav
+lokey=59 hikey=61
+lovel=70 hivel=127
+loop_end=194500
+loop_start=99955
+pitch_keycenter=60
+
+<region> sample=..\samples\2_mutes\harmon_stem\base\Eb4_p.wav
+lokey=62 hikey=64
+lovel=1 hivel=69
+loop_end=210634
+loop_start=111550
+pitch_keycenter=63
+
+<region> sample=..\samples\2_mutes\harmon_stem\base\Eb4_f.wav
+lokey=62 hikey=64
+lovel=70 hivel=127
+loop_end=144396
+loop_start=48816
+pitch_keycenter=63
+
+<region> sample=..\samples\2_mutes\harmon_stem\base\Gb4_p.wav
+lokey=65 hikey=67
+lovel=1 hivel=69
+loop_end=260071
+loop_start=147613
+pitch_keycenter=66
+
+<region> sample=..\samples\2_mutes\harmon_stem\base\Gb4_f.wav
+lokey=65 hikey=67
+lovel=70 hivel=127
+loop_end=151613
+loop_start=61025
+pitch_keycenter=66
+
+<region> sample=..\samples\2_mutes\harmon_stem\base\A4_p.wav
+lokey=68 hikey=70
+lovel=1 hivel=69
+loop_end=319142
+loop_start=123378
+pitch_keycenter=69
+
+<region> sample=..\samples\2_mutes\harmon_stem\base\A4_f.wav
+lokey=68 hikey=70
+lovel=70 hivel=127
+loop_end=227532
+loop_start=106548
+pitch_keycenter=69
+
+<region> sample=..\samples\2_mutes\harmon_stem\base\C5_p.wav
+lokey=71 hikey=73
+lovel=1 hivel=69
+loop_end=189061
+loop_start=99869
+pitch_keycenter=72
+
+<region> sample=..\samples\2_mutes\harmon_stem\base\C5_f.wav
+lokey=71 hikey=73
+lovel=70 hivel=127
+loop_end=261129
+loop_start=125976
+pitch_keycenter=72
+
+<region> sample=..\samples\2_mutes\harmon_stem\base\Eb5_p.wav
+lokey=74 hikey=76
+lovel=1 hivel=69
+loop_end=248176
+loop_start=162049
+pitch_keycenter=75
+
+<region> sample=..\samples\2_mutes\harmon_stem\base\Eb5_f.wav
+lokey=74 hikey=76
+lovel=70 hivel=127
+loop_end=151464
+loop_start=78323
+pitch_keycenter=75
+
+<region> sample=..\samples\2_mutes\harmon_stem\base\Gb5_p.wav
+lokey=77 hikey=79
+lovel=1 hivel=69
+loop_end=202720
+loop_start=97176
+pitch_keycenter=78
+
+<region> sample=..\samples\2_mutes\harmon_stem\base\Gb5_f.wav
+lokey=77 hikey=79
+lovel=70 hivel=127
+loop_end=264912
+loop_start=117149
+pitch_keycenter=78
+
+<region> sample=..\samples\2_mutes\harmon_stem\base\A5_p.wav
+lokey=80 hikey=82
+lovel=1 hivel=69
+loop_end=218089
+loop_start=62599
+pitch_keycenter=81
+
+<region> sample=..\samples\2_mutes\harmon_stem\base\A5_f.wav
+lokey=80 hikey=82
+lovel=70 hivel=127
+loop_end=135466
+loop_start=54394
+pitch_keycenter=81
+
+<region> sample=..\samples\2_mutes\harmon_stem\base\C6_p.wav
+lokey=83 hikey=99
+lovel=1 hivel=69
+loop_end=227904
+loop_start=94032
+pitch_keycenter=84
+
+<region> sample=..\samples\2_mutes\harmon_stem\base\C6_f.wav
+lokey=83 hikey=99
+lovel=70 hivel=127
+loop_end=259411
+loop_start=170586
+pitch_keycenter=84
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

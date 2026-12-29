@@ -1,0 +1,83 @@
+// Sfz exported from a sf2 file with Polyphone
+// Name      : BigBandTrumpets
+// Author    : Dan Hosier
+// Copyright : GNU GPL
+// Date      : 2026/11/26
+// Comment   : 
+
+<group>
+sw_last=47 // B2
+sw_label=2_mutes\cup\base\mute_base
+amp_veltrack=100
+ampeg_attack=0.000999942
+cutoff=4978
+fil_type=lpf_2p
+fil_veltrack=2400
+loop_mode=loop_continuous
+
+<region> sample=..\samples\2_mutes\cup\base\Gb3_f.wav
+lokey=52 hikey=55
+loop_end=116387
+loop_start=49522
+pitch_keycenter=54
+
+<region> sample=..\samples\2_mutes\cup\base\A3_f.wav
+lokey=56 hikey=58
+loop_end=286127
+loop_start=128842
+pitch_keycenter=57
+
+<region> sample=..\samples\2_mutes\cup\base\C4_f.wav
+lokey=59 hikey=61
+loop_end=251410
+loop_start=148064
+pitch_keycenter=60
+
+<region> sample=..\samples\2_mutes\cup\base\Eb4_f.wav
+lokey=62 hikey=64
+loop_end=183123
+loop_start=45598
+pitch_keycenter=63
+
+<region> sample=..\samples\2_mutes\cup\base\Gb4_f.wav
+lokey=65 hikey=67
+loop_end=168985
+loop_start=79957
+pitch_keycenter=66
+
+<region> sample=..\samples\2_mutes\cup\base\A4_f.wav
+lokey=68 hikey=70
+loop_end=156148
+loop_start=53538
+pitch_keycenter=69
+
+<region> sample=..\samples\2_mutes\cup\base\C5_f.wav
+lokey=71 hikey=73
+loop_end=159142
+loop_start=98134
+pitch_keycenter=72
+
+<region> sample=..\samples\2_mutes\cup\base\Eb5_f.wav
+lokey=74 hikey=76
+loop_end=166486
+loop_start=75512
+pitch_keycenter=75
+
+<region> sample=..\samples\2_mutes\cup\base\Gb5_f.wav
+lokey=77 hikey=79
+loop_end=259958
+loop_start=161532
+pitch_keycenter=78
+
+<region> sample=..\samples\2_mutes\cup\base\A5_f.wav
+lokey=80 hikey=82
+loop_end=272832
+loop_start=86034
+pitch_keycenter=81
+
+<region> sample=..\samples\2_mutes\cup\base\C6_f.wav
+lokey=83 hikey=100
+loop_end=187195
+loop_start=82660
+pitch_keycenter=84
+

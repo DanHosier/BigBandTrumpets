@@ -1,0 +1,157 @@
+// Sfz exported from a sf2 file with Polyphone
+// Name      : BigBandTrumpets
+// Author    : Dan Hosier
+// Copyright : GNU GPL
+// Date      : 2026/11/26
+// Comment   : 
+
+<group>
+sw_last=39// Eb2
+sw_label=Plunger_Closed_Base
+amp_veltrack=100
+ampeg_attack=0.000999942
+cutoff=4978
+fil_type=lpf_2p
+fil_veltrack=2400
+loop_mode=loop_continuous
+
+<region> sample=..\samples\2_mutes\plunger_closed\base\Gb3_p.wav
+lokey=52 hikey=55
+lovel=1 hivel=69
+loop_end=274599
+loop_start=131953
+pitch_keycenter=54
+
+<region> sample=..\samples\2_mutes\plunger_closed\base\Gb3_f.wav
+lokey=52 hikey=55
+lovel=70 hivel=127
+loop_end=222445
+loop_start=120885
+pitch_keycenter=54
+
+<region> sample=..\samples\2_mutes\plunger_closed\base\A3_p.wav
+lokey=56 hikey=58
+lovel=1 hivel=69
+loop_end=154784
+loop_start=65557
+pitch_keycenter=57
+
+<region> sample=..\samples\2_mutes\plunger_closed\base\A3_f.wav
+lokey=56 hikey=58
+lovel=70 hivel=127
+loop_end=204950
+loop_start=117919
+pitch_keycenter=57
+
+<region> sample=..\samples\2_mutes\plunger_closed\base\C4_p.wav
+lokey=59 hikey=61
+lovel=1 hivel=69
+loop_end=195330
+loop_start=71597
+pitch_keycenter=60
+
+<region> sample=..\samples\2_mutes\plunger_closed\base\C4_f.wav
+lokey=59 hikey=61
+lovel=70 hivel=127
+loop_end=217760
+loop_start=111630
+pitch_keycenter=60
+
+<region> sample=..\samples\2_mutes\plunger_closed\base\Eb4_p.wav
+lokey=62 hikey=64
+lovel=1 hivel=69
+loop_end=275885
+loop_start=146022
+pitch_keycenter=63
+
+<region> sample=..\samples\2_mutes\plunger_closed\base\Eb4_f.wav
+lokey=62 hikey=64
+lovel=70 hivel=127
+loop_end=279275
+loop_start=199473
+pitch_keycenter=63
+
+<region> sample=..\samples\2_mutes\plunger_closed\base\Gb4_p.wav
+lokey=65 hikey=67
+lovel=1 hivel=69
+loop_end=286605
+loop_start=173871
+pitch_keycenter=66
+
+<region> sample=..\samples\2_mutes\plunger_closed\base\Gb4_f.wav
+lokey=65 hikey=67
+lovel=70 hivel=127
+loop_end=170335
+loop_start=87406
+pitch_keycenter=66
+
+<region> sample=..\samples\2_mutes\plunger_closed\base\A4_p.wav
+lokey=68 hikey=70
+lovel=1 hivel=69
+loop_end=250048
+loop_start=138777
+pitch_keycenter=69
+
+<region> sample=..\samples\2_mutes\plunger_closed\base\A4_f.wav
+lokey=68 hikey=70
+lovel=70 hivel=127
+loop_end=272968
+loop_start=121904
+pitch_keycenter=69
+
+<region> sample=..\samples\2_mutes\plunger_closed\base\C5_p.wav
+lokey=71 hikey=73
+lovel=1 hivel=69
+loop_end=155284
+loop_start=56921
+pitch_keycenter=72
+
+<region> sample=..\samples\2_mutes\plunger_closed\base\C5_f.wav
+lokey=71 hikey=73
+lovel=70 hivel=127
+loop_end=225029
+loop_start=120420
+pitch_keycenter=72
+
+<region> sample=..\samples\2_mutes\plunger_closed\base\Eb5_p.wav
+lokey=74 hikey=76
+lovel=1 hivel=69
+loop_end=194800
+loop_start=82750
+pitch_keycenter=75
+
+<region> sample=..\samples\2_mutes\plunger_closed\base\Eb5_f.wav
+lokey=74 hikey=76
+lovel=70 hivel=127
+loop_end=109563
+loop_start=44444
+pitch_keycenter=75
+
+<region> sample=..\samples\2_mutes\plunger_closed\base\Gb5_p.wav
+lokey=77 hikey=79
+lovel=1 hivel=69
+loop_end=245336
+loop_start=155372
+pitch_keycenter=78
+
+<region> sample=..\samples\2_mutes\plunger_closed\base\Gb5_f.wav
+lokey=77 hikey=79
+lovel=70 hivel=127
+loop_end=264572
+loop_start=55008
+pitch_keycenter=78
+
+<region> sample=..\samples\2_mutes\plunger_closed\base\A5_p.wav
+lokey=80 hikey=99
+lovel=1 hivel=69
+loop_end=257407
+loop_start=143166
+pitch_keycenter=81
+
+<region> sample=..\samples\2_mutes\plunger_closed\base\A5_f.wav
+lokey=80 hikey=99
+lovel=70 hivel=127
+loop_end=263644
+loop_start=134534
+pitch_keycenter=81
+
