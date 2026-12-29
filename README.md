@@ -4,6 +4,11 @@ There are multiple trumpet setups (2 lead, 2 jazz) in the base open sounds, a fl
 and various effects used by a big band trumpet section. It is not intended to be a production ready sound
 font appropriate for recording setups. Currently, all samples are from an amateur musician.
 
+# Demos
+
+* Mutes Demo:  https://github.com/user-attachments/assets/37a95d2b-1051-43ff-88ec-497fb9687866
+* Effects Demo:  https://github.com/user-attachments/assets/73827663-0613-488a-9285-669738da7584
+
 **About the SFZ Format**
 This library uses the SFZ format, an open, text-based standard for virtual instruments. Unlike .sf2 SoundFonts
 which bundle everything into a single binary file—an SFZ library splits the instrument into two parts:
