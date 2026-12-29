@@ -42,7 +42,7 @@ BigBandTrumpets-<version>/
 ├── voices/   (your .sfz file(s)) (Use .sfz from the base of this directory and let it include the appropriate files)
 └── samples/               (extracted from samples.zip)
     └── ... (.flac audio files)
-Use code with caution.
+
 Important: The samples/ folder must sit right next to the .sfz file(s), not nested inside an extra samples/samples/ subfolder.
 
 3. Load the instrument
