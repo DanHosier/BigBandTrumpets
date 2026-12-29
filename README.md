@@ -35,14 +35,14 @@ Go to the Releases page and download the following two files from the Assets sec
 1. Extract Source code (zip) to the folder where you keep your SFZ instruments. This will create a folder named BigBandTrumpets-<version> containing the .sfz file(s).
 2. Extract samples.zip directly into that same BigBandTrumpets-<version> folder.
 3. Verify that your folder structure looks like this:
-text
+```
 BigBandTrumpets-<version>/
 ├── README.md
 ├── LICENSE
 ├── voices/   (your .sfz file(s)) (Use .sfz from the base of this directory and let it include the appropriate files)
 └── samples/               (extracted from samples.zip)
     └── ... (.flac audio files)
-
+```
 Important: The samples/ folder must sit right next to the .sfz file(s), not nested inside an extra samples/samples/ subfolder.
 
 3. Load the instrument
