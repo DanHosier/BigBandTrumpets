@@ -15,61 +15,61 @@ fil_type=lpf_2p
 fil_veltrack=2400
 loop_mode=loop_continuous
 
-<region> sample=..\samples\0_open_trumpet\common\bend\Gb3_m.wav
+<region> sample=..\samples\0_open_trumpet\common\bend\Gb3_m.flac
 lokey=52 hikey=55
 loop_end=114568
 loop_start=55760
 pitch_keycenter=54
 
-<region> sample=..\samples\0_open_trumpet\common\bend\A3_m.wav
+<region> sample=..\samples\0_open_trumpet\common\bend\A3_m.flac
 lokey=56 hikey=58
 loop_end=197832
 loop_start=100932
 pitch_keycenter=57
 
-<region> sample=..\samples\0_open_trumpet\common\bend\C4_m.wav
+<region> sample=..\samples\0_open_trumpet\common\bend\C4_m.flac
 lokey=59 hikey=61
 loop_end=146889
 loop_start=52678
 pitch_keycenter=60
 
-<region> sample=..\samples\0_open_trumpet\common\bend\Eb4_m.wav
+<region> sample=..\samples\0_open_trumpet\common\bend\Eb4_m.flac
 lokey=62 hikey=64
 loop_end=351182
 loop_start=228193
 pitch_keycenter=63
 
-<region> sample=..\samples\0_open_trumpet\common\bend\Gb4_m.wav
+<region> sample=..\samples\0_open_trumpet\common\bend\Gb4_m.flac
 lokey=65 hikey=67
 loop_end=258541
 loop_start=123494
 pitch_keycenter=66
 
-<region> sample=..\samples\0_open_trumpet\common\bend\A4_m.wav
+<region> sample=..\samples\0_open_trumpet\common\bend\A4_m.flac
 lokey=68 hikey=70
 loop_end=237015
 loop_start=133581
 pitch_keycenter=69
 
-<region> sample=..\samples\0_open_trumpet\common\bend\C5_m.wav
+<region> sample=..\samples\0_open_trumpet\common\bend\C5_m.flac
 lokey=71 hikey=73
 loop_end=232377
 loop_start=154186
 pitch_keycenter=72
 
-<region> sample=..\samples\0_open_trumpet\common\bend\Eb5_m.wav
+<region> sample=..\samples\0_open_trumpet\common\bend\Eb5_m.flac
 lokey=74 hikey=76
 loop_end=265973
 loop_start=167686
 pitch_keycenter=75
 
-<region> sample=..\samples\0_open_trumpet\common\bend\Gb5_m.wav
+<region> sample=..\samples\0_open_trumpet\common\bend\Gb5_m.flac
 lokey=77 hikey=79
 loop_end=219636
 loop_start=143602
 pitch_keycenter=78
 
-<region> sample=..\samples\0_open_trumpet\common\bend\A5_m.wav
+<region> sample=..\samples\0_open_trumpet\common\bend\A5_m.flac
 lokey=80 hikey=99
 loop_end=98980
 loop_start=55528

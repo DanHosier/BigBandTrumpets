@@ -15,61 +15,61 @@ fil_type=lpf_2p
 fil_veltrack=2400
 loop_mode=loop_continuous
 
-<region> sample=..\\samples\0_open_trumpet\common\fp_cresc\A3_f.wav
+<region> sample=..\\samples\0_open_trumpet\common\fp_cresc\A3_f.flac
 lokey=52 hikey=58
 loop_end=204616
 loop_start=45820
 pitch_keycenter=57
 
-<region> sample=..\\samples\0_open_trumpet\common\fp_cresc\C4_f.wav
+<region> sample=..\\samples\0_open_trumpet\common\fp_cresc\C4_f.flac
 lokey=59 hikey=61
 loop_end=200779
 loop_start=44478
 pitch_keycenter=60
 
-<region> sample=..\\samples\0_open_trumpet\common\fp_cresc\Eb4_f.wav
+<region> sample=..\\samples\0_open_trumpet\common\fp_cresc\Eb4_f.flac
 lokey=62 hikey=64
 loop_end=210489
 loop_start=76617
 pitch_keycenter=63
 
-<region> sample=..\\samples\0_open_trumpet\common\fp_cresc\Gb4_f.wav
+<region> sample=..\\samples\0_open_trumpet\common\fp_cresc\Gb4_f.flac
 lokey=65 hikey=67
 loop_end=215653
 loop_start=47656
 pitch_keycenter=66
 
-<region> sample=..\\samples\0_open_trumpet\common\fp_cresc\A4_f.wav
+<region> sample=..\\samples\0_open_trumpet\common\fp_cresc\A4_f.flac
 lokey=68 hikey=70
 loop_end=222438
 loop_start=44625
 pitch_keycenter=69
 
-<region> sample=..\\samples\0_open_trumpet\common\fp_cresc\C5_f.wav
+<region> sample=..\\samples\0_open_trumpet\common\fp_cresc\C5_f.flac
 lokey=71 hikey=73
 loop_end=218134
 loop_start=53233
 pitch_keycenter=72
 
-<region> sample=..\\samples\0_open_trumpet\common\fp_cresc\Eb5_f.wav
+<region> sample=..\\samples\0_open_trumpet\common\fp_cresc\Eb5_f.flac
 lokey=74 hikey=76
 loop_end=182800
 loop_start=133798
 pitch_keycenter=75
 
-<region> sample=..\\samples\0_open_trumpet\common\fp_cresc\Gb5_f.wav
+<region> sample=..\\samples\0_open_trumpet\common\fp_cresc\Gb5_f.flac
 lokey=77 hikey=79
 loop_end=210051
 loop_start=103538
 pitch_keycenter=78
 
-<region> sample=..\\samples\0_open_trumpet\common\fp_cresc\A5_f.wav
+<region> sample=..\\samples\0_open_trumpet\common\fp_cresc\A5_f.flac
 lokey=80 hikey=82
 loop_end=191508
 loop_start=44337
 pitch_keycenter=81
 
-<region> sample=..\\samples\0_open_trumpet\common\fp_cresc\C6_f.wav
+<region> sample=..\\samples\0_open_trumpet\common\fp_cresc\C6_f.flac
 lokey=83 hikey=99
 loop_end=215562
 loop_start=45655

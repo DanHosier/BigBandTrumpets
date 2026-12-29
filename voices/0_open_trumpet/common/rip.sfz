@@ -15,61 +15,61 @@ fil_type=lpf_2p
 fil_veltrack=2400
 loop_mode=loop_continuous
 
-<region> sample=..\samples\0_open_trumpet\common\rip\A3_f.wav
+<region> sample=..\samples\0_open_trumpet\common\rip\A3_f.flac
 lokey=52 hikey=58
 loop_end=99803
 loop_start=52942
 pitch_keycenter=57
 
-<region> sample=..\samples\0_open_trumpet\common\rip\C4_f.wav
+<region> sample=..\samples\0_open_trumpet\common\rip\C4_f.flac
 lokey=59 hikey=61
 loop_end=197414
 loop_start=108785
 pitch_keycenter=60
 
-<region> sample=..\samples\0_open_trumpet\common\rip\Eb4_f.wav
+<region> sample=..\samples\0_open_trumpet\common\rip\Eb4_f.flac
 lokey=62 hikey=64
 loop_end=245743
 loop_start=165039
 pitch_keycenter=63
 
-<region> sample=..\samples\0_open_trumpet\common\rip\Gb4_f.wav
+<region> sample=..\samples\0_open_trumpet\common\rip\Gb4_f.flac
 lokey=65 hikey=67
 loop_end=275323
 loop_start=59977
 pitch_keycenter=66
 
-<region> sample=..\samples\0_open_trumpet\common\rip\A4_f.wav
+<region> sample=..\samples\0_open_trumpet\common\rip\A4_f.flac
 lokey=68 hikey=70
 loop_end=169164
 loop_start=65008
 pitch_keycenter=69
 
-<region> sample=..\samples\0_open_trumpet\common\rip\C5_f.wav
+<region> sample=..\samples\0_open_trumpet\common\rip\C5_f.flac
 lokey=71 hikey=73
 loop_end=219205
 loop_start=115346
 pitch_keycenter=72
 
-<region> sample=..\samples\0_open_trumpet\common\rip\Eb5_f.wav
+<region> sample=..\samples\0_open_trumpet\common\rip\Eb5_f.flac
 lokey=74 hikey=76
 loop_end=233090
 loop_start=136464
 pitch_keycenter=75
 
-<region> sample=..\samples\0_open_trumpet\common\rip\Gb5_f.wav
+<region> sample=..\samples\0_open_trumpet\common\rip\Gb5_f.flac
 lokey=77 hikey=79
 loop_end=244981
 loop_start=155032
 pitch_keycenter=78
 
-<region> sample=..\samples\0_open_trumpet\common\rip\A5_f.wav
+<region> sample=..\samples\0_open_trumpet\common\rip\A5_f.flac
 lokey=80 hikey=82
 loop_end=244184
 loop_start=105566
 pitch_keycenter=81
 
-<region> sample=..\samples\0_open_trumpet\common\rip\C6_f.wav
+<region> sample=..\samples\0_open_trumpet\common\rip\C6_f.flac
 lokey=83 hikey=99
 loop_end=202506
 loop_start=138921
