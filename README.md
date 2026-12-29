@@ -20,6 +20,35 @@ which bundle everything into a single binary file—an SFZ library splits the in
 This SFZ sound font uses keyswitches (Lower than the trumpet range (E3) to control mute, instrument
 and effect changes.
 
+Installation
+
+To use this SFZ instrument, you need to download both the instrument mapping files (Source code) and the audio samples (samples.zip) from the latest release.
+
+1. Download the files
+
+Go to the Releases page and download the following two files from the Assets section:
+• Source code (zip) (or Source code (tar.gz) on Linux/macOS) — contains the .sfz instrument files.
+• samples.zip — contains the .flac audio samples.
+
+2. Extract and combine the folders
+
+1. Extract Source code (zip) to the folder where you keep your SFZ instruments. This will create a folder named BigBandTrumpets-<version> containing the .sfz file(s).
+2. Extract samples.zip directly into that same BigBandTrumpets-<version> folder.
+3. Verify that your folder structure looks like this:
+text
+BigBandTrumpets-<version>/
+├── README.md
+├── LICENSE
+├── voices/   (your .sfz file(s)) (Use .sfz from the base of this directory and let it include the appropriate files)
+└── samples/               (extracted from samples.zip)
+    └── ... (.flac audio files)
+Use code with caution.
+Important: The samples/ folder must sit right next to the .sfz file(s), not nested inside an extra samples/samples/ subfolder.
+
+3. Load the instrument
+
+Open your preferred SFZ player (such as sfizz, Sforzando, or LinuxSampler) in your DAW, music notation software or standalone host, and load the .sfz file from the extracted folder.
+
 ### KeySwitch Tables
 #### Color Voices
 | Voice | Note (Concert) | Note (Bb) | MIDI Number | Notes |
