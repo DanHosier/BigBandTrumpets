@@ -15,154 +15,154 @@ fil_type=lpf_2p
 fil_veltrack=2400
 loop_mode=loop_continuous
 
-<region> sample=..\samples\2_mutes\straight\base\Gb3_p.wav
+<region> sample=..\samples\2_mutes\straight\base\Gb3_p.flac
 lokey=52 hikey=55
 lovel=1 hivel=69
 loop_end=177248
 loop_start=106103
 pitch_keycenter=54
 
-<region> sample=..\samples\2_mutes\straight\base\Gb3_f.wav
+<region> sample=..\samples\2_mutes\straight\base\Gb3_f.flac
 lokey=52 hikey=55
 lovel=70 hivel=127
 loop_end=226718
 loop_start=149306
 pitch_keycenter=54
 
-<region> sample=..\samples\2_mutes\straight\base\A3_p.wav
+<region> sample=..\samples\2_mutes\straight\base\A3_p.flac
 lokey=56 hikey=58
 lovel=1 hivel=69
 loop_end=210420
 loop_start=128219
 pitch_keycenter=57
 
-<region> sample=..\samples\2_mutes\straight\base\A3_f.wav
+<region> sample=..\samples\2_mutes\straight\base\A3_f.flac
 lokey=56 hikey=58
 lovel=70 hivel=127
 loop_end=220084
 loop_start=131742
 pitch_keycenter=57
 
-<region> sample=..\samples\2_mutes\straight\base\C4_p.wav
+<region> sample=..\samples\2_mutes\straight\base\C4_p.flac
 lokey=59 hikey=61
 lovel=1 hivel=69
 loop_end=271682
 loop_start=132453
 pitch_keycenter=60
 
-<region> sample=..\samples\2_mutes\straight\base\C4_f.wav
+<region> sample=..\samples\2_mutes\straight\base\C4_f.flac
 lokey=59 hikey=61
 lovel=70 hivel=127
 loop_end=189930
 loop_start=93572
 pitch_keycenter=60
 
-<region> sample=..\samples\2_mutes\straight\base\Eb4_p.wav
+<region> sample=..\samples\2_mutes\straight\base\Eb4_p.flac
 lokey=62 hikey=64
 lovel=1 hivel=69
 loop_end=266993
 loop_start=132835
 pitch_keycenter=63
 
-<region> sample=..\samples\2_mutes\straight\base\Eb4_f.wav
+<region> sample=..\samples\2_mutes\straight\base\Eb4_f.flac
 lokey=62 hikey=64
 lovel=70 hivel=127
 loop_end=313798
 loop_start=184632
 pitch_keycenter=63
 
-<region> sample=..\samples\2_mutes\straight\base\Gb4_p.wav
+<region> sample=..\samples\2_mutes\straight\base\Gb4_p.flac
 lokey=65 hikey=67
 lovel=1 hivel=69
 loop_end=231413
 loop_start=101823
 pitch_keycenter=66
 
-<region> sample=..\samples\2_mutes\straight\base\Gb4_f.wav
+<region> sample=..\samples\2_mutes\straight\base\Gb4_f.flac
 lokey=65 hikey=67
 lovel=70 hivel=127
 loop_end=252354
 loop_start=136968
 pitch_keycenter=66
 
-<region> sample=..\samples\2_mutes\straight\base\A4_p.wav
+<region> sample=..\samples\2_mutes\straight\base\A4_p.flac
 lokey=68 hikey=70
 lovel=1 hivel=69
 loop_end=249655
 loop_start=140297
 pitch_keycenter=69
 
-<region> sample=..\samples\2_mutes\straight\base\A4_f.wav
+<region> sample=..\samples\2_mutes\straight\base\A4_f.flac
 lokey=68 hikey=70
 lovel=70 hivel=127
 loop_end=279524
 loop_start=151453
 pitch_keycenter=69
 
-<region> sample=..\samples\2_mutes\straight\base\C5_p.wav
+<region> sample=..\samples\2_mutes\straight\base\C5_p.flac
 lokey=71 hikey=73
 lovel=1 hivel=69
 loop_end=200827
 loop_start=58443
 pitch_keycenter=72
 
-<region> sample=..\samples\2_mutes\straight\base\C5_f.wav
+<region> sample=..\samples\2_mutes\straight\base\C5_f.flac
 lokey=71 hikey=73
 lovel=70 hivel=127
 loop_end=247737
 loop_start=145169
 pitch_keycenter=72
 
-<region> sample=..\samples\2_mutes\straight\base\Eb5_p.wav
+<region> sample=..\samples\2_mutes\straight\base\Eb5_p.flac
 lokey=74 hikey=76
 lovel=1 hivel=69
 loop_end=237466
 loop_start=113890
 pitch_keycenter=75
 
-<region> sample=..\samples\2_mutes\straight\base\Eb5_f.wav
+<region> sample=..\samples\2_mutes\straight\base\Eb5_f.flac
 lokey=74 hikey=76
 lovel=70 hivel=127
 loop_end=207342
 loop_start=71650
 pitch_keycenter=75
 
-<region> sample=..\samples\2_mutes\straight\base\Gb5_f.wav
+<region> sample=..\samples\2_mutes\straight\base\Gb5_f.flac
 lokey=77 hikey=79
 lovel=70 hivel=127
 loop_end=330788
 loop_start=216411
 pitch_keycenter=78
 
-<region> sample=..\samples\2_mutes\straight\base\gb5_p.wav
+<region> sample=..\samples\2_mutes\straight\base\gb5_p.flac
 lokey=77 hikey=79
 lovel=1 hivel=69
 loop_end=321295
 loop_start=216445
 pitch_keycenter=78
 
-<region> sample=..\samples\2_mutes\straight\base\A5_p.wav
+<region> sample=..\samples\2_mutes\straight\base\A5_p.flac
 lokey=80 hikey=82
 lovel=1 hivel=69
 loop_end=310107
 loop_start=204737
 pitch_keycenter=81
 
-<region> sample=..\samples\2_mutes\straight\base\A5_f.wav
+<region> sample=..\samples\2_mutes\straight\base\A5_f.flac
 lokey=80 hikey=82
 lovel=70 hivel=127
 loop_end=287755
 loop_start=155651
 pitch_keycenter=81
 
-<region> sample=..\samples\2_mutes\straight\base\C6_p.wav
+<region> sample=..\samples\2_mutes\straight\base\C6_p.flac
 lokey=83 hikey=99
 lovel=1 hivel=69
 loop_end=294787
 loop_start=170631
 pitch_keycenter=84
 
-<region> sample=..\samples\2_mutes\straight\base\C6_f.wav
+<region> sample=..\samples\2_mutes\straight\base\C6_f.flac
 lokey=83 hikey=99
 lovel=70 hivel=127
 loop_end=301257

@@ -15,42 +15,42 @@ fil_type=lpf_2p
 fil_veltrack=2400
 loop_mode=no_loop
 
-<region> sample=..\samples\0_open_trumpet\common\daht\A3_f.wav
+<region> sample=..\samples\0_open_trumpet\common\daht\A3_f.flac
 lokey=52 hikey=58
 pitch_keycenter=57
 
-<region> sample=..\samples\0_open_trumpet\common\daht\C4_f.wav
+<region> sample=..\samples\0_open_trumpet\common\daht\C4_f.flac
 lokey=59 hikey=61
 pitch_keycenter=60
 
-<region> sample=..\samples\0_open_trumpet\common\daht\Eb4_f.wav
+<region> sample=..\samples\0_open_trumpet\common\daht\Eb4_f.flac
 lokey=62 hikey=64
 pitch_keycenter=63
 
-<region> sample=..\samples\0_open_trumpet\common\daht\Gb4_f.wav
+<region> sample=..\samples\0_open_trumpet\common\daht\Gb4_f.flac
 lokey=65 hikey=67
 pitch_keycenter=66
 
-<region> sample=..\samples\0_open_trumpet\common\daht\A4_f.wav
+<region> sample=..\samples\0_open_trumpet\common\daht\A4_f.flac
 lokey=68 hikey=70
 pitch_keycenter=69
 
-<region> sample=..\samples\0_open_trumpet\common\daht\C5_f.wav
+<region> sample=..\samples\0_open_trumpet\common\daht\C5_f.flac
 lokey=71 hikey=73
 pitch_keycenter=72
 
-<region> sample=..\samples\0_open_trumpet\common\daht\Eb5_f.wav
+<region> sample=..\samples\0_open_trumpet\common\daht\Eb5_f.flac
 lokey=74 hikey=76
 pitch_keycenter=75
 
-<region> sample=..\samples\0_open_trumpet\common\daht\Gb5_f.wav
+<region> sample=..\samples\0_open_trumpet\common\daht\Gb5_f.flac
 lokey=77 hikey=79
 pitch_keycenter=78
 
-<region> sample=..\samples\0_open_trumpet\common\daht\A5_f.wav
+<region> sample=..\samples\0_open_trumpet\common\daht\A5_f.flac
 lokey=80 hikey=82
 pitch_keycenter=81
 
-<region> sample=..\samples\0_open_trumpet\common\daht\C6_f.wav
+<region> sample=..\samples\0_open_trumpet\common\daht\C6_f.flac
 lokey=83 hikey=99
 pitch_keycenter=84

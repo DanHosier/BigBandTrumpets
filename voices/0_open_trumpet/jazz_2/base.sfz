@@ -15,231 +15,231 @@ fil_type=lpf_2p
 fil_veltrack=2400
 loop_mode=loop_continuous
 
-<region> sample=..\samples\0_open_trumpet\jazz_2\base\Gb3_p.wav
+<region> sample=..\samples\0_open_trumpet\jazz_2\base\Gb3_p.flac
 lokey=52 hikey=55
 lovel=1 hivel=49
 loop_end=209575
 loop_start=88878
 pitch_keycenter=54
 
-<region> sample=..\samples\0_open_trumpet\jazz_2\base\Gb3_m.wav
+<region> sample=..\samples\0_open_trumpet\jazz_2\base\Gb3_m.flac
 lokey=52 hikey=55
 lovel=50 hivel=79
 loop_end=195430
 loop_start=68855
 pitch_keycenter=54
 
-<region> sample=..\samples\0_open_trumpet\jazz_2\base\Gb3_f.wav
+<region> sample=..\samples\0_open_trumpet\jazz_2\base\Gb3_f.flac
 lokey=52 hikey=55
 lovel=80 hivel=127
 loop_end=197293
 loop_start=62337
 pitch_keycenter=54
 
-<region> sample=..\samples\0_open_trumpet\jazz_2\base\A3_p.wav
+<region> sample=..\samples\0_open_trumpet\jazz_2\base\A3_p.flac
 lokey=56 hikey=58
 lovel=1 hivel=49
 loop_end=193525
 loop_start=51029
 pitch_keycenter=57
 
-<region> sample=..\samples\0_open_trumpet\jazz_2\base\A3_m.wav
+<region> sample=..\samples\0_open_trumpet\jazz_2\base\A3_m.flac
 lokey=56 hikey=58
 lovel=50 hivel=79
 loop_end=113168
 loop_start=45426
 pitch_keycenter=57
 
-<region> sample=..\samples\0_open_trumpet\jazz_2\base\A3_f.wav
+<region> sample=..\samples\0_open_trumpet\jazz_2\base\A3_f.flac
 lokey=56 hikey=58
 lovel=80 hivel=127
 loop_end=206738
 loop_start=111057
 pitch_keycenter=57
 
-<region> sample=..\samples\0_open_trumpet\jazz_2\base\C4_p.wav
+<region> sample=..\samples\0_open_trumpet\jazz_2\base\C4_p.flac
 lokey=59 hikey=61
 lovel=1 hivel=49
 loop_end=160749
 loop_start=59391
 pitch_keycenter=60
 
-<region> sample=..\samples\0_open_trumpet\jazz_2\base\C4_m.wav
+<region> sample=..\samples\0_open_trumpet\jazz_2\base\C4_m.flac
 lokey=59 hikey=61
 lovel=50 hivel=79
 loop_end=119679
 loop_start=50711
 pitch_keycenter=60
 
-<region> sample=..\samples\0_open_trumpet\jazz_2\base\C4_f.wav
+<region> sample=..\samples\0_open_trumpet\jazz_2\base\C4_f.flac
 lokey=59 hikey=61
 lovel=80 hivel=127
 loop_end=189709
 loop_start=101839
 pitch_keycenter=60
 
-<region> sample=..\samples\0_open_trumpet\jazz_2\base\Eb4_p.wav
+<region> sample=..\samples\0_open_trumpet\jazz_2\base\Eb4_p.flac
 lokey=62 hikey=64
 lovel=1 hivel=49
 loop_end=166570
 loop_start=76460
 pitch_keycenter=63
 
-<region> sample=..\samples\0_open_trumpet\jazz_2\base\Eb4_m.wav
+<region> sample=..\samples\0_open_trumpet\jazz_2\base\Eb4_m.flac
 lokey=62 hikey=64
 lovel=50 hivel=79
 loop_end=198795
 loop_start=88040
 pitch_keycenter=63
 
-<region> sample=..\samples\0_open_trumpet\jazz_2\base\Eb4_f.wav
+<region> sample=..\samples\0_open_trumpet\jazz_2\base\Eb4_f.flac
 lokey=62 hikey=64
 lovel=80 hivel=127
 loop_end=241250
 loop_start=134574
 pitch_keycenter=63
 
-<region> sample=..\samples\0_open_trumpet\jazz_2\base\Gb4_p.wav
+<region> sample=..\samples\0_open_trumpet\jazz_2\base\Gb4_p.flac
 lokey=65 hikey=67
 lovel=1 hivel=49
 loop_end=136293
 loop_start=50977
 pitch_keycenter=66
 
-<region> sample=..\samples\0_open_trumpet\jazz_2\base\Gb4_m.wav
+<region> sample=..\samples\0_open_trumpet\jazz_2\base\Gb4_m.flac
 lokey=65 hikey=67
 lovel=50 hivel=79
 loop_end=134075
 loop_start=49306
 pitch_keycenter=66
 
-<region> sample=..\samples\0_open_trumpet\jazz_2\base\Gb4_f.wav
+<region> sample=..\samples\0_open_trumpet\jazz_2\base\Gb4_f.flac
 lokey=65 hikey=67
 lovel=80 hivel=127
 loop_end=204046
 loop_start=118103
 pitch_keycenter=66
 
-<region> sample=..\samples\0_open_trumpet\jazz_2\base\A4_p.wav
+<region> sample=..\samples\0_open_trumpet\jazz_2\base\A4_p.flac
 lokey=68 hikey=70
 lovel=1 hivel=49
 loop_end=233139
 loop_start=95728
 pitch_keycenter=69
 
-<region> sample=..\samples\0_open_trumpet\jazz_2\base\A4_m.wav
+<region> sample=..\samples\0_open_trumpet\jazz_2\base\A4_m.flac
 lokey=68 hikey=70
 lovel=50 hivel=79
 loop_end=145747
 loop_start=88182
 pitch_keycenter=69
 
-<region> sample=..\samples\0_open_trumpet\jazz_2\base\A4_f.wav
+<region> sample=..\samples\0_open_trumpet\jazz_2\base\A4_f.flac
 lokey=68 hikey=70
 lovel=80 hivel=127
 loop_end=178531
 loop_start=50794
 pitch_keycenter=69
 
-<region> sample=..\samples\0_open_trumpet\jazz_2\base\C5_p.wav
+<region> sample=..\samples\0_open_trumpet\jazz_2\base\C5_p.flac
 lokey=71 hikey=73
 lovel=1 hivel=49
 loop_end=127455
 loop_start=49044
 pitch_keycenter=72
 
-<region> sample=..\samples\0_open_trumpet\jazz_2\base\C5_m.wav
+<region> sample=..\samples\0_open_trumpet\jazz_2\base\C5_m.flac
 lokey=71 hikey=73
 lovel=50 hivel=79
 loop_end=186409
 loop_start=72475
 pitch_keycenter=72
 
-<region> sample=..\samples\0_open_trumpet\jazz_2\base\C5_f.wav
+<region> sample=..\samples\0_open_trumpet\jazz_2\base\C5_f.flac
 lokey=71 hikey=73
 lovel=80 hivel=127
 loop_end=235684
 loop_start=143266
 pitch_keycenter=72
 
-<region> sample=..\samples\0_open_trumpet\jazz_2\base\Eb5_p.wav
+<region> sample=..\samples\0_open_trumpet\jazz_2\base\Eb5_p.flac
 lokey=74 hikey=76
 lovel=1 hivel=49
 loop_end=151390
 loop_start=44553
 pitch_keycenter=75
 
-<region> sample=..\samples\0_open_trumpet\jazz_2\base\Eb5_m.wav
+<region> sample=..\samples\0_open_trumpet\jazz_2\base\Eb5_m.flac
 lokey=74 hikey=76
 lovel=50 hivel=79
 loop_end=252728
 loop_start=156641
 pitch_keycenter=75
 
-<region> sample=..\samples\0_open_trumpet\jazz_2\base\Eb5_f.wav
+<region> sample=..\samples\0_open_trumpet\jazz_2\base\Eb5_f.flac
 lokey=74 hikey=76
 lovel=80 hivel=127
 loop_end=209954
 loop_start=108868
 pitch_keycenter=75
 
-<region> sample=..\samples\0_open_trumpet\jazz_2\base\Gb5_p.wav
+<region> sample=..\samples\0_open_trumpet\jazz_2\base\Gb5_p.flac
 lokey=77 hikey=79
 lovel=1 hivel=49
 loop_end=193748
 loop_start=119724
 pitch_keycenter=78
 
-<region> sample=..\samples\0_open_trumpet\jazz_2\base\Gb5_m.wav
+<region> sample=..\samples\0_open_trumpet\jazz_2\base\Gb5_m.flac
 lokey=77 hikey=79
 lovel=50 hivel=79
 loop_end=256640
 loop_start=46828
 pitch_keycenter=78
 
-<region> sample=..\samples\0_open_trumpet\jazz_2\base\Gb5_f.wav
+<region> sample=..\samples\0_open_trumpet\jazz_2\base\Gb5_f.flac
 lokey=77 hikey=79
 lovel=80 hivel=127
 loop_end=267934
 loop_start=150318
 pitch_keycenter=78
 
-<region> sample=..\samples\0_open_trumpet\jazz_2\base\A5_p.wav
+<region> sample=..\samples\0_open_trumpet\jazz_2\base\A5_p.flac
 lokey=80 hikey=82
 lovel=1 hivel=49
 loop_end=210945
 loop_start=128802
 pitch_keycenter=81
 
-<region> sample=..\samples\0_open_trumpet\jazz_2\base\A5_m.wav
+<region> sample=..\samples\0_open_trumpet\jazz_2\base\A5_m.flac
 lokey=80 hikey=82
 lovel=50 hivel=79
 loop_end=238947
 loop_start=158160
 pitch_keycenter=81
 
-<region> sample=..\samples\0_open_trumpet\jazz_2\base\A5_f.wav
+<region> sample=..\samples\0_open_trumpet\jazz_2\base\A5_f.flac
 lokey=80 hikey=82
 lovel=80 hivel=127
 loop_end=164473
 loop_start=72433
 pitch_keycenter=81
 
-<region> sample=..\samples\0_open_trumpet\jazz_2\base\C6_p.wav
+<region> sample=..\samples\0_open_trumpet\jazz_2\base\C6_p.flac
 lokey=83 hikey=99
 lovel=1 hivel=49
 loop_end=219915
 loop_start=135612
 pitch_keycenter=84
 
-<region> sample=..\samples\0_open_trumpet\jazz_2\base\C6_m.wav
+<region> sample=..\samples\0_open_trumpet\jazz_2\base\C6_m.flac
 lokey=83 hikey=99
 lovel=50 hivel=79
 loop_end=156074
 loop_start=82652
 pitch_keycenter=84
 
-<region> sample=..\samples\0_open_trumpet\jazz_2\base\C6_f.wav
+<region> sample=..\samples\0_open_trumpet\jazz_2\base\C6_f.flac
 lokey=83 hikey=99
 lovel=80 hivel=127
 loop_end=166320

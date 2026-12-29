@@ -15,67 +15,67 @@ fil_type=lpf_2p
 fil_veltrack=2400
 loop_mode=loop_continuous
 
-<region> sample=..\samples\0_open_trumpet\common\wide_vibrato\Gb3_p.wav
+<region> sample=..\samples\0_open_trumpet\common\wide_vibrato\Gb3_p.flac
 lokey=52 hikey=55
 loop_end=173120
 loop_start=80736
 pitch_keycenter=54
 
-<region> sample=..\samples\0_open_trumpet\common\wide_vibrato\A3_p.wav
+<region> sample=..\samples\0_open_trumpet\common\wide_vibrato\A3_p.flac
 lokey=56 hikey=58
 loop_end=255311
 loop_start=134381
 pitch_keycenter=57
 
-<region> sample=..\samples\0_open_trumpet\common\wide_vibrato\C4_p.wav
+<region> sample=..\samples\0_open_trumpet\common\wide_vibrato\C4_p.flac
 lokey=59 hikey=61
 loop_end=243672
 loop_start=90890
 pitch_keycenter=60
 
-<region> sample=..\samples\0_open_trumpet\common\wide_vibrato\Eb4_p.wav
+<region> sample=..\samples\0_open_trumpet\common\wide_vibrato\Eb4_p.flac
 lokey=62 hikey=64
 loop_end=232585
 loop_start=135154
 pitch_keycenter=63
 
-<region> sample=..\samples\0_open_trumpet\common\wide_vibrato\Gb4_p.wav
+<region> sample=..\samples\0_open_trumpet\common\wide_vibrato\Gb4_p.flac
 lokey=65 hikey=67
 loop_end=320205
 loop_start=194182
 pitch_keycenter=66
 
-<region> sample=..\samples\0_open_trumpet\common\wide_vibrato\A4_p.wav
+<region> sample=..\samples\0_open_trumpet\common\wide_vibrato\A4_p.flac
 lokey=68 hikey=70
 loop_end=377838
 loop_start=79766
 pitch_keycenter=69
 
-<region> sample=..\samples\0_open_trumpet\common\wide_vibrato\C5_p.wav
+<region> sample=..\samples\0_open_trumpet\common\wide_vibrato\C5_p.flac
 lokey=71 hikey=73
 loop_end=328049
 loop_start=113232
 pitch_keycenter=72
 
-<region> sample=..\samples\0_open_trumpet\common\wide_vibrato\Eb5_p.wav
+<region> sample=..\samples\0_open_trumpet\common\wide_vibrato\Eb5_p.flac
 lokey=74 hikey=76
 loop_end=393988
 loop_start=275598
 pitch_keycenter=75
 
-<region> sample=..\samples\0_open_trumpet\common\wide_vibrato\Gb5_p.wav
+<region> sample=..\samples\0_open_trumpet\common\wide_vibrato\Gb5_p.flac
 lokey=77 hikey=79
 loop_end=243957
 loop_start=112503
 pitch_keycenter=78
 
-<region> sample=..\samples\0_open_trumpet\common\wide_vibrato\A5_p.wav
+<region> sample=..\samples\0_open_trumpet\common\wide_vibrato\A5_p.flac
 lokey=80 hikey=82
 loop_end=357135
 loop_start=221453
 pitch_keycenter=81
 
-<region> sample=..\samples\0_open_trumpet\common\wide_vibrato\C6_p.wav
+<region> sample=..\samples\0_open_trumpet\common\wide_vibrato\C6_p.flac
 lokey=83 hikey=99
 loop_end=291480
 loop_start=140351
